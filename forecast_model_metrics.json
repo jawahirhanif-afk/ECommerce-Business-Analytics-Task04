@@ -1,0 +1,9 @@
+{
+  "model": "Linear regression with time trend and month seasonality (sine/cosine features)",
+  "train_months": 36,
+  "test_months": 12,
+  "MAE": 1848.48,
+  "RMSE": 2250.23,
+  "MAPE_percent": 10.95,
+  "forecast_horizon_months": 12
+}

@@ -1,0 +1,19 @@
+{
+  "dataset_type": "simulated educational data",
+  "raw_rows": 6518,
+  "cleaned_rows": 6500,
+  "duplicate_rows_removed": 18,
+  "revenue": 734375.92,
+  "profit": 277327.71,
+  "orders": 6500,
+  "customers": 1799,
+  "average_order_value": 112.98,
+  "profit_margin": 0.3776,
+  "repeat_customer_share": 0.8816,
+  "top_category": "Electronics",
+  "lowest_category": "Sports",
+  "top_region": "West",
+  "lowest_region": "East",
+  "top_channel": "Website",
+  "latest_year_yoy_growth": 0.0851
+}
